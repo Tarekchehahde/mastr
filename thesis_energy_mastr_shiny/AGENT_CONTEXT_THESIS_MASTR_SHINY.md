@@ -4,6 +4,13 @@
 
 ---
 
+## Mirror: WORK track and optional local umbrella
+
+- **WORK (ETL + production Shiny):** [`Tarekchehahde/mastr-shiny`](https://github.com/Tarekchehahde/mastr-shiny) — same **BNetzA MaStR** data family; publishes dated GitHub Releases (Parquet/DuckDB). Thesis apps stay here; they do **not** need a second ETL when consuming those releases (override with `MASTR_REPO` / `MASTR_TAG` / `MASTR_LOCAL_DB` as needed). Agent handoff for that repo: [`mastr-shiny` `docs/AGENT_HANDOFF.md`](https://github.com/Tarekchehahde/mastr-shiny/blob/main/docs/AGENT_HANDOFF.md).
+- **Local disk layout (optional):** some workspaces use a **parent folder** (often named `MaStR/`) with **`WORK/`** and **`THESIS/`** README stubs plus **`METADATA.json`** — metadata only, not another app. Typical siblings: `MaStR/` (umbrella), `mastr-shiny/` (clone), `mastr/` or `mastr-thesis/` (clone of this repo). Paths are machine-specific and are **not** committed into this Git repo.
+
+---
+
 ## Copy this prompt into a new chat
 
 ```
@@ -68,7 +75,7 @@ From GitHub (no full clone of parent folder structure — `subdir` must point at
 ```r
 shiny::runGitHub(
   "Tarekchehahde/mastr",
-  ref    = "master",
+  ref    = "main",
   subdir = "thesis_energy_mastr_shiny/apps/thesis_battery_lithium/01_batteries_deutschland"
 )
 ```
@@ -94,4 +101,4 @@ mastr/
     └── data/thesis_static/lithium_projects_de.csv
 ```
 
-*Last updated: thesis track relocated from transtek monorepo into Tarekchehahde/mastr.*
+*Last updated: thesis track relocated from transtek monorepo into Tarekchehahde/mastr; added mirror pointers to mastr-shiny and optional local MaStR umbrella; runGitHub ref aligned to `main`.*

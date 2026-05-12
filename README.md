@@ -13,6 +13,11 @@ Self-contained R/Shiny apps for **battery storage**, **storage technology mix**,
 
 The bundled `R/mastr_data.R` defaults to GitHub Releases on **`Tarekchehahde/transtek`** (Parquet/DuckDB assets). Set `MASTR_REPO`, `MASTR_TAG`, or `MASTR_LOCAL_DB` if you host data elsewhere — see the thesis README.
 
+### WORK track and optional local umbrella
+
+- **Production ETL + general MaStR Shiny:** [`Tarekchehahde/mastr-shiny`](https://github.com/Tarekchehahde/mastr-shiny) — same BNetzA MaStR register; thesis code here does **not** duplicate that pipeline when you keep using published release assets.
+- **Grouping clones on disk:** optional parent folder (commonly `MaStR/`) with `WORK/` and `THESIS/` README stubs and `METADATA.json` documents both tracks without merging repos. Keep `mastr-shiny` and this repository as **sibling** clones; local paths are not stored in Git.
+
 ### Origin
 
 This track was **moved out of** the Transtek monorepo (`transtek` → `mastr-shiny/shiny/`) so thesis work stays in a dedicated MaStR-focused repository.
