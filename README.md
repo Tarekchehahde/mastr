@@ -1,5 +1,7 @@
 # mastr
 
+**This repository on GitHub is the canonical home for the thesis track** (and any other MaStR-related topics you add here). The thesis Shiny tree is **not** “local-only”: clone, branch, PR, and releases are all **remote** at `github.com/Tarekchehahde/mastr`.
+
 MaStR (**Marktstammdatenregister**)–related analysis and tooling. This repository is split by topic so different projects do not share one flat tree.
 
 ## `thesis_energy_mastr_shiny/` — thesis / research track (isolated)

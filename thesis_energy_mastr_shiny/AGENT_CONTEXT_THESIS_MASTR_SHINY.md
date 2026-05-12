@@ -2,6 +2,8 @@
 
 **Purpose:** Hand off the **thesis / research** Shiny track. This code lives only in **`Tarekchehahde/mastr`** under **`thesis_energy_mastr_shiny/`** (not in the Transtek website repo).
 
+**Remote vs local:** The **authoritative** thesis source is this **GitHub** repository (`Tarekchehahde/mastr`, default branch `main`). A sibling **`MaStR/`** folder on someone’s laptop (README stubs) is **optional** and **does not** host the thesis codebase; edits and history belong **here on the remote**.
+
 ---
 
 ## Mirror: WORK track and optional local umbrella
@@ -101,4 +103,4 @@ mastr/
     └── data/thesis_static/lithium_projects_de.csv
 ```
 
-*Last updated: thesis track relocated from transtek monorepo into Tarekchehahde/mastr; mirror pointers to mastr-shiny; runGitHub ref `main`; clarified GitHub `mastr` vs local `MaStR/` umbrella and suggested clone dir `mastr-thesis/`.*
+*Last updated: thesis track relocated from transtek monorepo into Tarekchehahde/mastr; mirror pointers to mastr-shiny; runGitHub ref `main`; clarified GitHub `mastr` vs local `MaStR/` umbrella; stated canonical thesis source is the **remote** repo.*
