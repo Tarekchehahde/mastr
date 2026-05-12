@@ -7,7 +7,7 @@
 ## Mirror: WORK track and optional local umbrella
 
 - **WORK (ETL + production Shiny):** [`Tarekchehahde/mastr-shiny`](https://github.com/Tarekchehahde/mastr-shiny) — same **BNetzA MaStR** data family; publishes dated GitHub Releases (Parquet/DuckDB). Thesis apps stay here; they do **not** need a second ETL when consuming those releases (override with `MASTR_REPO` / `MASTR_TAG` / `MASTR_LOCAL_DB` as needed). Agent handoff for that repo: [`mastr-shiny` `docs/AGENT_HANDOFF.md`](https://github.com/Tarekchehahde/mastr-shiny/blob/main/docs/AGENT_HANDOFF.md).
-- **Local disk layout (optional):** some workspaces use a **parent folder** (often named `MaStR/`) with **`WORK/`** and **`THESIS/`** README stubs plus **`METADATA.json`** — metadata only, not another app. Typical siblings: `MaStR/` (umbrella), `mastr-shiny/` (clone), `mastr/` or `mastr-thesis/` (clone of this repo). Paths are machine-specific and are **not** committed into this Git repo.
+- **Local disk layout (optional):** some workspaces keep a **sibling folder** **`MaStR/`** (capital **S**) with **`WORK/`** and **`THESIS/`** README stubs plus **`METADATA.json`** — **local-only** daily-work index, **not** a GitHub repo and **not** a second copy of this code. Typical siblings: `MaStR/` (umbrella), `mastr-shiny/` (WORK clone), **`mastr-thesis/`** (clone of **this** GitHub repo `Tarekchehahde/mastr`). Avoid naming that clone `mastr` next to `MaStR/` if it confuses you; the **canonical remote** remains **`github.com/Tarekchehahde/mastr`** regardless of the folder name. Paths are machine-specific and are **not** committed into this Git repo.
 
 ---
 
@@ -101,4 +101,4 @@ mastr/
     └── data/thesis_static/lithium_projects_de.csv
 ```
 
-*Last updated: thesis track relocated from transtek monorepo into Tarekchehahde/mastr; added mirror pointers to mastr-shiny and optional local MaStR umbrella; runGitHub ref aligned to `main`.*
+*Last updated: thesis track relocated from transtek monorepo into Tarekchehahde/mastr; mirror pointers to mastr-shiny; runGitHub ref `main`; clarified GitHub `mastr` vs local `MaStR/` umbrella and suggested clone dir `mastr-thesis/`.*

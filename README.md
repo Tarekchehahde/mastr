@@ -16,7 +16,7 @@ The bundled `R/mastr_data.R` defaults to GitHub Releases on **`Tarekchehahde/tra
 ### WORK track and optional local umbrella
 
 - **Production ETL + general MaStR Shiny:** [`Tarekchehahde/mastr-shiny`](https://github.com/Tarekchehahde/mastr-shiny) — same BNetzA MaStR register; thesis code here does **not** duplicate that pipeline when you keep using published release assets.
-- **Grouping clones on disk:** optional parent folder (commonly `MaStR/`) with `WORK/` and `THESIS/` README stubs and `METADATA.json` documents both tracks without merging repos. Keep `mastr-shiny` and this repository as **sibling** clones; local paths are not stored in Git.
+- **Local daily-work index (not this Git repo):** some machines keep a sibling folder **`MaStR/`** with `WORK/` and `THESIS/` README stubs plus `METADATA.json`. That tree is **for your disk only**; it is **not** `Tarekchehahde/mastr` on GitHub. Clone **this** repository into a clearly named directory (e.g. **`mastr-thesis/`**) next to `MaStR/` so the remote name `mastr` never clashes with local umbrella paths.
 
 ### Origin
 
